@@ -11,7 +11,13 @@ def classify_status(code: int) -> str:
         return "unknown"
 
     
-def number_lines(lines: list[str]) -> list[str]: #не нашел где применить enumerate, хотя хотел изначально черз него 
+def number_lines(lines: list[str]) -> list[str]: # не нашел где применить enumerate, хотя хотел изначально черз него 
+    # Смотри, enumerate тебе возвращает номер элемента и сам элемент
+    # То есть:
+        #  for line in lines: ... - тут у тебя в line будет строка
+        #  for i, line in enumerate(lines): ... - тут у тебя в line также будет строка, а в i - номер строки.
+        #  Попробуй сделать цикл по второму примеру, выведи в консоль что у тебя внутри i каждую итерацию будет
+        # находится.
     result = []
     for line in lines:
         line = line.strip()
